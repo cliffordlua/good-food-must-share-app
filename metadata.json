@@ -1,0 +1,8 @@
+{
+  "name": "Good Food Must Share",
+  "description": "Good food brings people together. Browse Edward's freshly cooked daily neighbourhood dishes, reserve portions in SGD, and manage kitchen menus with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
